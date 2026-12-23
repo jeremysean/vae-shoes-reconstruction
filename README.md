@@ -34,8 +34,8 @@ The VAE successfully captures global structure and color distribution, though fi
 ## Repository Structure
 
 ```
-vae-image-reconstruction/
-├── VAE_model.ipynb
+vae-shoes-reconstruction/
+├── VAE.ipynb
 ├── results/
 │   └── reconstruction.png
 ├── README.md
